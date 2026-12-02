@@ -36,7 +36,7 @@
 a=b+c*d
 `
 # OUTPUT
-<img width="1917" height="553" alt="image" src="https://github.com/user-attachments/assets/04aef7dd-412e-4709-8036-e49a6e8bff2e" />
+<img width="1917" height="800" alt="image" src="https://github.com/user-attachments/assets/9cb18baa-c920-4c79-bbad-7bb141a16f52" />
 
 # RESULT
 ## The lexical analyzer is implemented using lex and the output is verified.
